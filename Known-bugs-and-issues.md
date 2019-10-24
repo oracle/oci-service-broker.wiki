@@ -1,5 +1,5 @@
 
-# Known Issues
+## Known Issues
 1. Issue doing CRUD operations on ServiceInstance/ServiceBinding when using Container Engine for Kubernetes(OKE) kubeconfig 2.0.0:
 
    **Problem:** Error creating/updating/deleting/getting ServiceInstance/ServiceBinding when using OKE kubeconfig 2.0.0.
@@ -8,4 +8,4 @@
  
    **Cause:** Oracle Service Broker deployed in OKE is not able to understand additional attributes added as by OKE as part of kubeconfig 2.0.0 tokens.
 
-   **Solution:** Upgrading to OSB version 1.3.1 should fix the issue. After upgrade, delete and recreate the failed the ServiceInstance to have it immediately created.
+   **Solution:** Upgrading to OSB version 1.3.1 should fix this issue.
